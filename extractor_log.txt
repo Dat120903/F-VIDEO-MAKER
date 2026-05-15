@@ -1,0 +1,3 @@
+Connecting to Browser...
+Found existing Veo3 tab: https://labs.google/fx/tools/flow/project/7e3c757b-1612-431e-afc0-d762ee565e30
+Successfully extracted tokens to veo3_tokens.json

@@ -1,0 +1,37 @@
+[15:52:03] ============================================================
+[15:52:03] E2E TEST: Full Sora Video Generation
+[15:52:03] ============================================================
+[15:52:04] Loaded 94 cookies
+[15:52:04] STEP 1: Navigating to Sora drafts...
+[15:52:10] Waiting for composer...
+[15:52:10] Textarea found!
+[15:52:10] STEP 2: Typing prompt: 'cinematic aerial drone shot of a beautiful tropical beach with turquoise water and white sand at sunset, golden hour lighting'
+[15:52:17] Prompt typed successfully!
+[15:52:17] Prompt verification: 'cinematic aerial drone shot of a beautiful tropica...' (len=125)
+[15:52:17] STEP 3: Opening Settings menu...
+[15:52:17] Settings button found: aria='Settings' at (979, 686)
+[15:52:18] Settings menu OPENED with 3 items:
+[15:52:18]   - OrientationPortrait
+[15:52:18]   - Duration10s
+[15:52:18]   - Videos1 video
+[15:52:18] Attempting to select Landscape orientation...
+[15:52:19] Settings menu closed.
+[15:52:19] STEP 4: Taking snapshot of existing drafts...
+[15:52:19] Snapshot: 7 existing drafts
+[15:52:19] STEP 5: Finding and clicking Create button...
+[15:52:19] Create button state: {"disabled": false, "dataDisabled": "false", "dataState": "closed"}
+[15:52:19] Clicking Create button...
+[15:52:19] Create button clicked via Playwright!
+[15:52:22] STEP 6: Verifying submission...
+[15:52:22] SUCCESS! Prompt cleared (len=0). Video generation SUBMITTED!
+[15:52:22] STEP 7: Monitoring video generation (polling every 10s, max 5 min)...
+[15:52:22] [0s] Grid: 2 total, 2 new | Ready: 0, Loading: 0, Violation: 1
+[15:52:22]   Card 0: UNKNOWN | href=
+[15:52:22]   Card 1: VIOLATION | href=
+[15:52:22] ALL VIOLATED! Generation failed due to content policy.
+[15:52:22] 
+============================================================
+[15:52:22] E2E TEST COMPLETE!
+[15:52:22] Results saved to: c:\Users\thanh\AIVideo\test_e2e_result2.txt
+[15:52:22] Browser staying open for 30s for manual inspection...
+[15:52:22] ============================================================

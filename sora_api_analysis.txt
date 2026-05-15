@@ -1,0 +1,1052 @@
+--- GET https://sora.chatgpt.com/backend/project_y/v2/me ---
+Status: 200
+RESPONSE BODY:
+{
+  "profile": {
+    "user_id": "user-VLUUiHbmP4SpXNvHIjviqiEX",
+    "username": "thanhdat120903",
+    "profile_picture_url": "https://cdn.openai.com/sora/images/profile_placeholder_v4.png",
+    "profile_picture_id": null,
+    "profile_picture_file_id": null,
+    "is_default_profile_picture": true,
+    "cover_photo_url": null,
+    "verified": false,
+    "follower_count": 0,
+    "following_count": 0,
+    "post_count": 2,
+    "reply_count": 0,
+    "likes_received_count": 0,
+    "remix_count": 0,
+    "cameo_count": 0,
+    "is_following": false,
+    "is_blocked": false,
+    "followed_by": [],
+    "plan_type": null,
+    "permalink": "https://sora.chatgpt.com/profile/thanhdat120903",
+    "can_cameo": false,
+    "created_at": 1765439200.843412,
+    "updated_at": 1773385927.766184,
+    "banned_at": null,
+    "calpico_is_enabled": true,
+    "can_message": true,
+    "sora_who_can_message_me": "everyone",
+    "chatgpt_who_can_message_me": "connections_only",
+    "is_public_figure": false,
+    "public_figure_name": null,
+    "character_count": 0,
+    "owner_profile": null,
+    "social_context": null,
+    "verification_info": null,
+    "display_name": "Đạt Nguyễn Thành",
+    "location": null,
+    "description": null,
+    "birthday": null,
+    "website": null,
+    "work": null,
+    "schools": null,
+    "follows_you": false
+  },
+  "my_info": {
+    "is_phone_number_verified": null,
+    "is_underage": false,
+    "has_imported_contacts": null,
+    "signup_date": 1767861493.079171,
+    "email": "thanhdat120903@gmail.com",
+    "invite_url": "https://sora.chatgpt.com/invite?code=N3YKD5",
+    "invite_message": "https://sora.chatgpt.com/invite?code=N3YKD5 👀",
+    "invite_code": "N3YKD5",
+    "invites_remaining": 10,
+    "num_redemption_gens": 10
+  }
+}
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/check ---
+Status: 200
+RESPONSE BODY:
+{
+  "rate_limit_and_credit_balance": {
+    "rate_limit_reached": false,
+    "access_resets_in_seconds": 86096,
+    "credit_remaining": 0,
+    "estimated_num_videos_remaining": 26,
+    "estimated_num_purchased_videos_remaining": 0
+  },
+  "type": "allowed"
+}
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/project_y/cameos/me ---
+Status: 404
+RESPONSE BODY:
+{
+  "error": {
+    "message": "Invalid URL (GET /backend/project_y/cameos/me)",
+    "type": "invalid_request_error",
+    "param": null,
+    "code": null
+  }
+}
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- POST https://sora.chatgpt.com/backend/nf/moderate_prompt ---
+Status: 200
+REQUEST BODY:
+{
+  "prompt": "1 cô gái đi chơi "
+}
+RESPONSE BODY:
+{
+  "is_violation": false
+}
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- POST https://sora.chatgpt.com/backend/nf/moderate_prompt ---
+Status: 200
+REQUEST BODY:
+{
+  "prompt": "1 cô gái đi chơi với "
+}
+RESPONSE BODY:
+{
+  "is_violation": false
+}
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- POST https://sora.chatgpt.com/backend/nf/moderate_prompt ---
+Status: 200
+REQUEST BODY:
+{
+  "prompt": "1 cô gái đi chơi với đội "
+}
+RESPONSE BODY:
+{
+  "is_violation": false
+}
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- POST https://sora.chatgpt.com/backend/nf/moderate_prompt ---
+Status: 200
+REQUEST BODY:
+{
+  "prompt": "1 cô gái đi chơi với đ"
+}
+RESPONSE BODY:
+{
+  "is_violation": false
+}
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- POST https://sora.chatgpt.com/backend/nf/moderate_prompt ---
+Status: 200
+REQUEST BODY:
+{
+  "prompt": "1 cô gái đi chơi với đôi "
+}
+RESPONSE BODY:
+{
+  "is_violation": false
+}
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- POST https://sora.chatgpt.com/backend/nf/moderate_prompt ---
+Status: 200
+REQUEST BODY:
+{
+  "prompt": "1 cô gái đi chơi với đôi giày này"
+}
+RESPONSE BODY:
+{
+  "is_violation": false
+}
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- POST https://sora.chatgpt.com/backend/project_y/file/upload ---
+Status: 200
+RESPONSE BODY:
+{
+  "asset_pointer": "sediment://file_000000000e8871f5aa18a80a3763b05c",
+  "file_id": "file_000000000e8871f5aa18a80a3763b05c",
+  "url": "https://oaisdmntprcentralus.blob.core.windows.net/files/00000000-0e88-71f5-aa18-a80a3763b05c/raw?se=2026-03-16T03%3A11%3A47Z&sp=r&sv=2026-02-06&sr=b&scid=e74c2ae0-b55c-41bf-a4ab-09ffb4aabec2&skoid=9ccea605-1409-4478-82eb-9c83b25dc1b0&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-15T17%3A05%3A42Z&ske=2026-03-16T17%3A05%3A42Z&sks=b&skv=2026-02-06&sig=Rh557INjR8zdvmHt2gM2VVnE7OdS022A6UFbE/wNMaw%3D",
+  "size": 144358,
+  "azure_asset_pointer": null,
+  "contains_realistic_person": false,
+  "contains_mild_sexualized_person": false,
+  "user_error_message": null
+}
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- POST https://sora.chatgpt.com/backend/nf/bulk_create ---
+Status: 200
+REQUEST BODY:
+{
+  "kind": "video",
+  "prompt": "1 cô gái đi chơi với đôi giày này",
+  "title": null,
+  "orientation": "portrait",
+  "size": "small",
+  "n_frames": 300,
+  "inpaint_items": [
+    {
+      "kind": "file",
+      "file_id": "file_000000000e8871f5aa18a80a3763b05c",
+      "frames": null,
+      "entity": null
+    }
+  ],
+  "remix_target_id": null,
+  "reroll_target_id": null,
+  "project_config": null,
+  "trim_config": null,
+  "metadata": null,
+  "cameo_ids": null,
+  "cameo_replacements": null,
+  "model": "sy_8",
+  "style_id": null,
+  "audio_caption": null,
+  "audio_transcript": null,
+  "video_caption": null,
+  "storyboard_id": null,
+  "nsamples": 2
+}
+RESPONSE BODY:
+{
+  "items": [
+    {
+      "id": "task_01kkt9rvc6fxxt15d7pzq88q84",
+      "draft": null,
+      "priority": 1,
+      "rate_limit_and_credit_balance": {
+        "rate_limit_reached": false,
+        "access_resets_in_seconds": 86058,
+        "credit_remaining": 0,
+        "estimated_num_videos_remaining": 25,
+        "estimated_num_purchased_videos_remaining": 0
+      },
+      "task_type": "video_gen"
+    },
+    {
+      "id": "task_01kkt9rvb8ftntm0kbrq6bx31q",
+      "draft": null,
+      "priority": 1,
+      "rate_limit_and_credit_balance": {
+        "rate_limit_reached": false,
+        "access_resets_in_seconds": 86058,
+        "credit_remaining": 0,
+        "estimated_num_videos_remaining": 26,
+        "estimated_num_purchased_videos_remaining": 0
+      },
+      "task_type": "video_gen"
+    }
+  ],
+  "cursor": null
+}
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- GET https://sora.chatgpt.com/backend/nf/pending/v2 ---
+Status: 200
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+
+--- POST https://sora.chatgpt.com/backend/project_y/viewed ---
+Status: 200
+REQUEST BODY:
+{
+  "rich_views": {
+    "views": [
+      {
+        "id": "gen_01kkt9y41efn9ty3ag2tcdcpwk",
+        "first_view_time": 1773630626.868,
+        "exit_view_time": 1773630639.161,
+        "loop_count": 1,
+        "watch_time": 12.27999997138977,
+        "dwell_time": 12.292999982833862,
+        "is_head_cache": null,
+        "ranking_session_id": null,
+        "source": null,
+        "feed_position": null
+      }
+    ]
+  }
+}
+AUTH HEADERS: {
+  "authorization": "Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6IjE5MzQ0ZTY1LWJiYzktNDRkMS1hOWQwLWY5NTdiMDc5Y...",
+  "oai-device-id": "2c254a81-cc24-4b2e-afe9-8ca9536be2fc",
+  "oai-language": "en-US"
+}
+

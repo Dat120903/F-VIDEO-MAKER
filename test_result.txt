@@ -1,0 +1,127 @@
+============================================================
+[TEST] Launching headed browser...
+[TEST] Loaded 94 cookies
+[TEST] Navigating to https://sora.chatgpt.com/drafts...
+[TEST] Waiting for composer...
+[TEST] Textarea found!
+
+============================================================
+[TEST] ANALYZING ALL BUTTONS NEAR COMPOSER
+============================================================
+
+  Button #0:
+    aria-label: 'Settings'
+    text: 'Settings'
+    sr-only: ''
+    disabled: False, data-disabled: ''
+    position: x=2 y=670 w=48 h=48
+    hasSvg: True
+    pathDs: ['M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16M2 12C2 6.477 6.477 2 12 ', 'M13.3 12a1.3 1.3 0 1 1-2.6 0 1.3 1.3 0 0 1 2.6 0M17.3 12a1.3']
+    data-state: 'closed'
+
+  Button #1:
+    aria-label: ''
+    text: 'Edit'
+    sr-only: ''
+    disabled: False, data-disabled: ''
+    position: x=859 y=709 w=48 h=36
+    hasSvg: False
+    pathDs: []
+    data-state: ''
+
+  Button #2:
+    aria-label: ''
+    text: 'Attach media'
+    sr-only: 'Attach media'
+    disabled: False, data-disabled: 'false'
+    position: x=279 y=668 w=36 h=36
+    hasSvg: True
+    pathDs: ['M12 6a1 1 0 0 1 1 1v4h4a1 1 0 1 1 0 2h-4v4a1 1 0 1 1-2 0v-4H']
+    data-state: ''
+
+  Button #3:
+    aria-label: ''
+    text: 'Storyboard'
+    sr-only: ''
+    disabled: False, data-disabled: ''
+    position: x=321 y=668 w=95 h=36
+    hasSvg: False
+    pathDs: []
+    data-state: 'closed'
+
+  Button #4:
+    aria-label: 'Settings'
+    text: 'Settings'
+    sr-only: 'Settings'
+    disabled: False, data-disabled: ''
+    position: x=961 y=668 w=36 h=36
+    hasSvg: True
+    pathDs: ['M14.5 5a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-3.874 1a4.002 4.002 0 0']
+    data-state: 'closed'
+
+  Button #5:
+    aria-label: ''
+    text: 'Create video'
+    sr-only: 'Create video'
+    disabled: True, data-disabled: 'true'
+    position: x=1003 y=668 w=36 h=36
+    hasSvg: True
+    pathDs: ['M11.293 5.293a1 1 0 0 1 1.414 0l5 5a1 1 0 0 1-1.414 1.414L13']
+    data-state: 'closed'
+
+============================================================
+[TEST] TESTING SETTINGS BUTTON STRATEGY
+============================================================
+{
+  "found": true,
+  "submitInfo": {
+    "x": 1003,
+    "y": 668,
+    "w": 36,
+    "h": 36,
+    "aria": "",
+    "srOnly": "Create video",
+    "dataDisabled": "true"
+  },
+  "settingsInfo": {
+    "x": 961,
+    "y": 668,
+    "w": 36,
+    "h": 36,
+    "aria": "Settings",
+    "text": "Settings",
+    "pathDs": [
+      "M14.5 5a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-3.874 1a4.002"
+    ]
+  },
+  "distance": 6
+}
+
+[TEST] CLICKING Settings button...
+Menu result: {
+  "opened": true,
+  "itemCount": 3,
+  "items": [
+    {
+      "text": "OrientationPortrait"
+    },
+    {
+      "text": "Duration10s"
+    },
+    {
+      "text": "Videos1 video"
+    }
+  ]
+}
+
+============================================================
+[TEST] TESTING CREATE BUTTON STRATEGIES
+============================================================
+  S0 (aria-label): NOT FOUND | null
+  S1 (sr-only): FOUND | {"sr": "Create video", "dd": "true"}
+  S2 (M11.293+V18a1): FOUND | {"dd": "true"}
+  S3 (path^M11.293): FOUND | {"dd": "true"}
+
+============================================================
+[TEST] ALL DONE! Results saved to test_result.txt
+============================================================

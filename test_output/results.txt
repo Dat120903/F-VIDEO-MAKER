@@ -1,0 +1,129 @@
+============================================================
+TEST: Sora Video Detection & Download
+============================================================
+[1] Loaded 94 cookies from sora_1_cookies.json
+[2] Launching browser...
+[3] Navigating to sora.chatgpt.com/drafts...
+[4] Current URL: https://sora.chatgpt.com/drafts
+[5] Running JS card evaluation (target=3)...
+
+============================================================
+RESULTS:
+============================================================
+Total cards: 11
+All card hrefs: [
+  "/d/gen_01kkjmd0gpeq3r8b0y5nfw487w",
+  "/d/gen_01kkjmar4vf0hvbxagbqms1rfg",
+  "/d/gen_01kkjm8v83ew5v6hq9cd20n0y2",
+  "/d/gen_01kkjk1qvffdabd31xq6yz8rmr",
+  "/d/gen_01kkjjzz17e2jb0ckwjp598bd1",
+  "/d/gen_01kkjjyryrexg8vvkpenak5z3z",
+  "/d/gen_01kkgjxvene3dttrytay861cvz",
+  "/d/gen_01kkgdgfc2f46vmv30cv7s31ra",
+  "/d/gen_01kkax1z2je2vass74akfsd7wd",
+  "/d/gen_01kkax1x6rer7svfxck71bb430"
+]
+First card href: /d/gen_01kkjmd0gpeq3r8b0y5nfw487w
+First card text: 
+First card innerHTML:
+<div class="relative h-full w-full"><div class="relative h-full w-full" style="aspect-ratio: 0.55 / 1;"><div class="absolute left-0 top-0 h-full w-full"><div class="relative h-full w-full"><div class="absolute left-0 top-0 h-full w-full"><div class="[&amp;&gt;video]:object-cover" style="width: 100%; height: 100%;"><video src="https://videos.openai.com/az/files/19d9dea070a9b08_00000000-ff78-7280-9dbf-298ef9d32edc%2Fdrvs%2Fmd%2Fraw?se=2026-03-19T03%3A00%3A00Z&amp;sp=r&amp;sv=2026-02-06&amp;sr=b&amp;skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&amp;sktid=a48cca56-e6da-484e-a814-9c849652bcb3&amp;skt=2026-03-13T03%3A20%3A40Z&amp;ske=2026-03-20T03%3A25%3A40Z&amp;sks=b&amp;skv=2026-02-06&amp;sig=Nag%2BveUTDEocsPCJByp/JpsHW39aWQZ2B5kaZ%2BXEeNU%3D&amp;ac=oaisdsorprsouthcentralus" preload="metadata" lo
+
+Ready: True
+Ready count: 3
+Loading count: 0
+Failed count: 0
+URLs: ['gen_01kkjmd0gpeq3r8b0y5nfw487w', 'gen_01kkjmar4vf0hvbxagbqms1rfg', 'gen_01kkjm8v83ew5v6hq9cd20n0y2']
+
+Card details:
+{
+  "idx": 0,
+  "status": "ready",
+  "href": "/d/gen_01kkjmd0gpeq3r8b0y5nfw487w",
+  "hasVideo": true,
+  "hasImg": false,
+  "hasSpinner": false,
+  "isVisible": true,
+  "videoSrc": "https://videos.openai.com/az/files/19d9dea070a9b08_00000000-ff78-7280-9dbf-298ef9d32edc%2Fdrvs%2Fmd%",
+  "videoCurrentSrc": "https://videos.openai.com/az/files/19d9dea070a9b08_00000000-ff78-7280-9dbf-298ef9d32edc%2Fdrvs%2Fmd%",
+  "w": 222,
+  "h": 404
+}
+{
+  "idx": 1,
+  "status": "ready",
+  "href": "/d/gen_01kkjmar4vf0hvbxagbqms1rfg",
+  "hasVideo": true,
+  "hasImg": false,
+  "hasSpinner": false,
+  "isVisible": true,
+  "videoSrc": "https://videos.openai.com/az/files/1ed6742000fc523_00000000-5540-7282-a7fc-e150a50d8094%2Fdrvs%2Fmd%",
+  "videoCurrentSrc": "https://videos.openai.com/az/files/1ed6742000fc523_00000000-5540-7282-a7fc-e150a50d8094%2Fdrvs%2Fmd%",
+  "w": 222,
+  "h": 404
+}
+{
+  "idx": 2,
+  "status": "ready",
+  "href": "/d/gen_01kkjm8v83ew5v6hq9cd20n0y2",
+  "hasVideo": true,
+  "hasImg": false,
+  "hasSpinner": false,
+  "isVisible": true,
+  "videoSrc": "https://videos.openai.com/az/files/914f86582d17004_00000000-50fc-7283-9916-0e4e185b1a50%2Fdrvs%2Fmd%",
+  "videoCurrentSrc": "https://videos.openai.com/az/files/914f86582d17004_00000000-50fc-7283-9916-0e4e185b1a50%2Fdrvs%2Fmd%",
+  "w": 222,
+  "h": 404
+}
+
+[6] Download test: gen_01kkjmd0gpeq3r8b0y5nfw487w
+    Navigating to https://sora.chatgpt.com/d/gen_01kkjmd0gpeq3r8b0y5nfw487w...
+    Current URL: https://sora.chatgpt.com/d/gen_01kkjmd0gpeq3r8b0y5nfw487w
+    Video element: {
+    "found": true,
+    "src": "https://videos.openai.com/az/files/00000000-ff78-7280-9dbf-298ef9d32edc%2Fraw?se=2026-03-19T03%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-13T03%3A20%3A40Z&ske=2026-03-20T03%3A25%3A40Z&sks=b&skv=2026-02-06&sig=o%2B0PSfiQ77G4VzpayAH8rPrpVwlG5rPzuJNzpe5aUV4%3D&ac=oaisdsorprsouthcentralus",
+    "currentSrc": "https://videos.openai.com/az/files/00000000-ff78-7280-9dbf-298ef9d32edc%2Fraw?se=2026-03-19T03%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-13T03%3A20%3A40Z&ske=2026-03-20T03%3A25%3A40Z&sks=b&skv=2026-02-06&sig=o%2B0PSfiQ77G4VzpayAH8rPrpVwlG5rPzuJNzpe5aUV4%3D&ac=oaisdsorprsouthcentralus",
+    "poster": "https://videos.openai.com/az/files/a16ff3c8bd9e5ce_00000000-ff78-7280-9dbf-298ef9d32edc%2Fdrvs%2Fthumbnail%2Fraw?se=2026-03-19T03%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-13T03%3A20%3A40Z&ske=2026-03-20T03%3A25%3A40Z&sks=b&skv=2026-02-06&sig=yjsaBjJuw1mhze9vdlWWiK1f826wOslijRJ5XaqMdDc%3D&ac=oaisdsorprsouthcentralus",
+    "sources": []
+}
+    Visible buttons: [
+    {
+        "text": "Search",
+        "ariaLabel": "Search"
+    },
+    {
+        "text": "Activity",
+        "ariaLabel": "Activity"
+    },
+    {
+        "text": "Settings",
+        "ariaLabel": "Settings"
+    },
+    {
+        "text": "",
+        "ariaLabel": null
+    },
+    {
+        "text": "",
+        "ariaLabel": null
+    },
+    {
+        "text": "",
+        "ariaLabel": null
+    },
+    {
+        "text": "",
+        "ariaLabel": null
+    },
+    {
+        "text": "",
+        "ariaLabel": null
+    },
+    {
+        "text": "Extend",
+        "ariaLabel": null
+    },
+    {
+        "text": "Post",
+        "ariaLabel": null
+    }
+]

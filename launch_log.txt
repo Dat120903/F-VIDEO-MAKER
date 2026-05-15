@@ -1,0 +1,4 @@
+Launching Chrome with User Data: C:\Users\thanh\AIVideo\sora_tool\chrome_data
+BROWSER READY on port 9222
+Please log in and navigate to the creation interface.
+Do NOT close this terminal window.

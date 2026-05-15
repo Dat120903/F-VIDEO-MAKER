@@ -1,0 +1,10 @@
+2026/03/18-03:19:31.745 57b4 Reusing MANIFEST C:\Users\thanh\AIVideo\temp_grok_profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/18-03:19:31.751 57b4 Recovering log #3
+2026/03/18-03:19:31.752 57b4 Level-0 table #3: started
+2026/03/18-03:19:31.756 57b4 Level-0 table #3: 77548 bytes OK
+2026/03/18-03:19:31.757 57b4 Recovering log #4
+2026/03/18-03:19:31.759 57b4 Reusing old log C:\Users\thanh\AIVideo\temp_grok_profile\Default\Local Storage\leveldb/000004.log 
+2026/03/18-03:19:31.761 57b4 Delete type=0 #3
+2026/03/18-03:20:31.779 6760 Level-0 table #6: started
+2026/03/18-03:20:31.792 6760 Level-0 table #6: 76701 bytes OK
+2026/03/18-03:20:31.794 6760 Delete type=0 #4

@@ -1,0 +1,14 @@
+{
+  "Default": {
+    "orientation": "Dọc",
+    "duration": "10s"
+  },
+  "Portrait": {
+    "orientation": "Dọc",
+    "duration": "15s"
+  },
+  "Landscape": {
+    "orientation": "Ngang",
+    "duration": "10s"
+  }
+}

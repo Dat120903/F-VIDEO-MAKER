@@ -1,0 +1,209 @@
+Total drafts: 10
+
+[0] kind=sora_error, task_id=task_01kkwqepjben5vg7z7y8cg011h, error_reason=preprocessing_validation
+
+[1] kind=sora_error, task_id=task_01kkwqendmecftpvh4q1mj6e7f, error_reason=preprocessing_validation
+
+[2] kind=sora_error, task_id=task_01kkwqeksnfezbh8j07rk4xwvf, error_reason=preprocessing_validation
+
+[3] kind=sora_error, task_id=task_01kkwpfg4ze0e93ajbxjghcszy, error_reason=preprocessing_validation
+
+[4] kind=sora_error, task_id=task_01kkwpfe2ef7g93b30dta36q79, error_reason=preprocessing_validation
+
+[5] kind=sora_error, task_id=task_01kkwpfez6fdctszdc13efn999, error_reason=preprocessing_validation
+
+[6] kind=sora_draft, task_id=task_01kktz4hw1fx2r77n2xetvbqzq, error_reason=
+    SUCCESS! id=gen_01kktzb3pafebvj0n0k4ek86gk
+    Detail keys: ['can_create_character', 'can_extend', 'can_remix', 'can_storyboard', 'created_at', 'creation_config', 'download_urls', 'downloadable_url', 'draft_reviewed', 'duration_s', 'encodings', 'generation_id', 'generation_type', 'has_children', 'height', 'id', 'kind', 'operations', 'post', 'post_visibility', 'prompt', 'rooted_project', 'shot_data', 'storyboard_id', 'tags', 'task_id', 'title', 'unwrap', 'url', 'width']
+    downloadable_url: https://videos.openai.com/az/files/00000000-9a58-7282-ac0c-ebd2596eb3d4%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-
+    encodings keys: ['endcard_wm', 'gif', 'ld', 'md', 'source', 'source_wm', 'thumbnail', 'unfurl']
+    encodings.source.path = https://videos.openai.com/az/files/00000000-9a58-7282-ac0c-ebd2596eb3d4%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-
+    encodings.source_wm.path = https://videos.openai.com/az/files/00000000-9a58-7282-ac0c-ebd2596eb3d4%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-
+    encodings.thumbnail.path = https://videos.openai.com/az/files/5aec348f8f51838_00000000-9a58-7282-ac0c-ebd2596eb3d4%2Fdrvs%2Fthumbnail%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2
+    encodings.unfurl.path = https://videos.openai.com/az/files/613601ef11b0f4c_00000000-e3a0-7284-b363-2c545c7d60d2%2Fdrvs%2Flink_thumbnail%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r
+    encodings.md.path = https://videos.openai.com/az/files/39efc665ce1e953_00000000-9a58-7282-ac0c-ebd2596eb3d4%2Fdrvs%2Fmd%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-
+    encodings.ld.path = https://videos.openai.com/az/files/493895b433628c8_00000000-9a58-7282-ac0c-ebd2596eb3d4%2Fdrvs%2Fld%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-
+    encodings.gif.path = https://videos.openai.com/az/files/ed2a2d0fbb705c6_00000000-9a58-7282-ac0c-ebd2596eb3d4%2Fdrvs%2Fgif%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02
+    Full JSON:
+{
+  "id": "gen_01kktzb3pafebvj0n0k4ek86gk",
+  "kind": "sora_draft",
+  "url": "https://videos.openai.com/az/files/39efc665ce1e953_00000000-9a58-7282-ac0c-ebd2596eb3d4%2Fdrvs%2Fmd%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A22%3A16Z&ske=2026-03-23T03%3A27%3A16Z&sks=b&skv=2026-02-06&sig=qYfD4oHMqHya78BYNgTD6nR6vd4Gn4od8Gd83PHpL8U%3D&ac=oaisdsorprwestus",
+  "downloadable_url": "https://videos.openai.com/az/files/00000000-9a58-7282-ac0c-ebd2596eb3d4%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A22%3A16Z&ske=2026-03-23T03%3A27%3A16Z&sks=b&skv=2026-02-06&sig=udHgB8n6%2BIMIQ3y9Onk%2BnECErpgZS7gXEU5BpA41LYk%3D&ac=oaisdsorprwestus",
+  "download_urls": {
+    "watermark": "https://videos.openai.com/az/files/00000000-9a58-7282-ac0c-ebd2596eb3d4%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A22%3A16Z&ske=2026-03-23T03%3A27%3A16Z&sks=b&skv=2026-02-06&sig=udHgB8n6%2BIMIQ3y9Onk%2BnECErpgZS7gXEU5BpA41LYk%3D&ac=oaisdsorprwestus",
+    "no_watermark": null,
+    "endcard_watermark": null
+  },
+  "width": 352,
+  "height": 640,
+  "duration_s": 15.1,
+  "generation_type": "video_gen",
+  "created_at": 1773653060.79241,
+  "prompt": "video t\u00e2m tr\u1ea1ng",
+  "title": null,
+  "encodings": {
+    "source": {
+      "path": "https://videos.openai.com/az/files/00000000-9a58-7282-ac0c-ebd2596eb3d4%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A22%3A16Z&ske=2026-03-23T03%3A27%3A16Z&sks=b&skv=2026-02-06&sig=udHgB8n6%2BIMIQ3y9Onk%2BnECErpgZS7gXEU5BpA41LYk%3D&ac=oaisdsorprwestus",
+      "size": 11490107,
+      "duration_secs": 15.1,
+      "ssim": 0.9936802
+    },
+    "source_wm": {
+      "path": "https://videos.openai.com/az/files/00000000-9a58-7282-ac0c-ebd2596eb3d4%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A22%3A16Z&ske=2026-03-23T03%3A27%3A16Z&sks=b&skv=2026-02-06&sig=udHgB8n6%2BIMIQ3y9Onk%2BnECErpgZS7gXEU5BpA41LYk%3D&ac=oaisdsorprwestus",
+      "size": 11490107,
+      "duration_secs": 15.1,
+      "ssim": 0.9936802
+    },
+    "endcard_wm": null,
+    "thumbnail": {
+      "path": "https://videos.openai.com/az/files/5aec348f8f51838_00000000-9a58-7282-ac0c-ebd2596eb3d4%2Fdrvs%2Fthumbnail%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A22%3A16Z&ske=2026-03-23T03%3A27%3A16Z&sks=b&skv=2026-02-06&sig=l0iWefs3YrTlTQnBZBjHa8HaxpGUzSOLZBLLxeVuGIU%3D&ac=oaisdsorprwestus",
+      "size": null,
+   
+
+[7] kind=sora_draft, task_id=task_01kkts8tt0e72vg0kp2tv4cfy4, error_reason=
+    SUCCESS! id=gen_01kktsatn2fegs20nfhxy9vqf8
+    Detail keys: ['can_create_character', 'can_extend', 'can_remix', 'can_storyboard', 'created_at', 'creation_config', 'download_urls', 'downloadable_url', 'draft_reviewed', 'duration_s', 'encodings', 'generation_id', 'generation_type', 'has_children', 'height', 'id', 'kind', 'operations', 'post', 'post_visibility', 'prompt', 'rooted_project', 'shot_data', 'storyboard_id', 'tags', 'task_id', 'title', 'unwrap', 'url', 'width']
+    downloadable_url: https://videos.openai.com/az/files/00000000-2978-7283-bce0-13e9719b3e01%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-
+    encodings keys: ['endcard_wm', 'gif', 'ld', 'md', 'source', 'source_wm', 'thumbnail', 'unfurl']
+    encodings.source.path = https://videos.openai.com/az/files/00000000-2978-7283-bce0-13e9719b3e01%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-
+    encodings.source_wm.path = https://videos.openai.com/az/files/00000000-2978-7283-bce0-13e9719b3e01%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-
+    encodings.thumbnail.path = https://videos.openai.com/az/files/22d2d8cc532c885_00000000-2978-7283-bce0-13e9719b3e01%2Fdrvs%2Fthumbnail%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2
+    encodings.unfurl.path = https://videos.openai.com/az/files/98db1384841f450_00000000-7114-7283-a12e-b6b2efc2dd51%2Fdrvs%2Flink_thumbnail%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r
+    encodings.md.path = https://videos.openai.com/az/files/d7bf11d1865627e_00000000-2978-7283-bce0-13e9719b3e01%2Fdrvs%2Fmd%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-
+    encodings.ld.path = https://videos.openai.com/az/files/877849449f942d0_00000000-2978-7283-bce0-13e9719b3e01%2Fdrvs%2Fld%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-
+    encodings.gif.path = https://videos.openai.com/az/files/9a03bd84ce48127_00000000-2978-7283-bce0-13e9719b3e01%2Fdrvs%2Fgif%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02
+    Full JSON:
+{
+  "id": "gen_01kktsatn2fegs20nfhxy9vqf8",
+  "kind": "sora_draft",
+  "url": "https://videos.openai.com/az/files/d7bf11d1865627e_00000000-2978-7283-bce0-13e9719b3e01%2Fdrvs%2Fmd%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A20%3A40Z&ske=2026-03-23T03%3A25%3A40Z&sks=b&skv=2026-02-06&sig=kt6oKT3ImZeL4DPLrvqxWWf2qRgH01F2O9dvPL%2B/Nuk%3D&ac=oaisdsorprwestus2",
+  "downloadable_url": "https://videos.openai.com/az/files/00000000-2978-7283-bce0-13e9719b3e01%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A20%3A40Z&ske=2026-03-23T03%3A25%3A40Z&sks=b&skv=2026-02-06&sig=xBPKacTNff3wzJ9yUDR%2BvEK46V5zvVeSIQQI6XyvyJY%3D&ac=oaisdsorprwestus2",
+  "download_urls": {
+    "watermark": "https://videos.openai.com/az/files/00000000-2978-7283-bce0-13e9719b3e01%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A20%3A40Z&ske=2026-03-23T03%3A25%3A40Z&sks=b&skv=2026-02-06&sig=xBPKacTNff3wzJ9yUDR%2BvEK46V5zvVeSIQQI6XyvyJY%3D&ac=oaisdsorprwestus2",
+    "no_watermark": null,
+    "endcard_watermark": null
+  },
+  "width": 640,
+  "height": 352,
+  "duration_s": 5.1,
+  "generation_type": "video_gen",
+  "created_at": 1773646751.37924,
+  "prompt": "A beautiful cinematic shot of ocean waves crashing on a rocky shore at sunset",
+  "title": null,
+  "encodings": {
+    "source": {
+      "path": "https://videos.openai.com/az/files/00000000-2978-7283-bce0-13e9719b3e01%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A20%3A40Z&ske=2026-03-23T03%3A25%3A40Z&sks=b&skv=2026-02-06&sig=xBPKacTNff3wzJ9yUDR%2BvEK46V5zvVeSIQQI6XyvyJY%3D&ac=oaisdsorprwestus2",
+      "size": 4445042,
+      "duration_secs": 5.1,
+      "ssim": 0.9923592
+    },
+    "source_wm": {
+      "path": "https://videos.openai.com/az/files/00000000-2978-7283-bce0-13e9719b3e01%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A20%3A40Z&ske=2026-03-23T03%3A25%3A40Z&sks=b&skv=2026-02-06&sig=xBPKacTNff3wzJ9yUDR%2BvEK46V5zvVeSIQQI6XyvyJY%3D&ac=oaisdsorprwestus2",
+      "size": 4445042,
+      "duration_secs": 5.1,
+      "ssim": 0.9923592
+    },
+    "endcard_wm": null,
+    "thumbnail": {
+      "path": "https://videos.openai.com/az/files/22d2d8cc532c885_00000000-2978-7283-bce0-13e9719b3e01%2Fdrvs%2Fthumbnail%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A20%3A40Z&ske=2026-03-23T03%3A25%3A40Z&sks=b&skv=2026-02-06&sig=Y/napJrJfH/JjNo2LS8xhWCF57IH2nALUGq88JuHno0%3D
+
+[8] kind=sora_draft, task_id=task_01kktp0zs1eb89x0hqwyah3n2b, error_reason=
+    SUCCESS! id=gen_01kktp36vjfpfvnp6qs51asx11
+    Detail keys: ['can_create_character', 'can_extend', 'can_remix', 'can_storyboard', 'created_at', 'creation_config', 'download_urls', 'downloadable_url', 'draft_reviewed', 'duration_s', 'encodings', 'generation_id', 'generation_type', 'has_children', 'height', 'id', 'kind', 'operations', 'post', 'post_visibility', 'prompt', 'rooted_project', 'shot_data', 'storyboard_id', 'tags', 'task_id', 'title', 'unwrap', 'url', 'width']
+    downloadable_url: https://videos.openai.com/az/files/00000000-7cc8-7284-bd3d-3af50d552f58%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-
+    encodings keys: ['endcard_wm', 'gif', 'ld', 'md', 'source', 'source_wm', 'thumbnail', 'unfurl']
+    encodings.source.path = https://videos.openai.com/az/files/00000000-7cc8-7284-bd3d-3af50d552f58%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-
+    encodings.source_wm.path = https://videos.openai.com/az/files/00000000-7cc8-7284-bd3d-3af50d552f58%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-
+    encodings.thumbnail.path = https://videos.openai.com/az/files/986383fc14ec3f9_00000000-7cc8-7284-bd3d-3af50d552f58%2Fdrvs%2Fthumbnail%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2
+    encodings.unfurl.path = https://videos.openai.com/az/files/6555a9c3dda63b8_00000000-51c4-7285-9756-6ebd8e07a399%2Fdrvs%2Flink_thumbnail%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r
+    encodings.md.path = https://videos.openai.com/az/files/cb116b470f716ca_00000000-7cc8-7284-bd3d-3af50d552f58%2Fdrvs%2Fmd%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-
+    encodings.ld.path = https://videos.openai.com/az/files/4a9d12f22ea8da8_00000000-7cc8-7284-bd3d-3af50d552f58%2Fdrvs%2Fld%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-
+    encodings.gif.path = https://videos.openai.com/az/files/e8622c7914bbe44_00000000-7cc8-7284-bd3d-3af50d552f58%2Fdrvs%2Fgif%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02
+    Full JSON:
+{
+  "id": "gen_01kktp36vjfpfvnp6qs51asx11",
+  "kind": "sora_draft",
+  "url": "https://videos.openai.com/az/files/cb116b470f716ca_00000000-7cc8-7284-bd3d-3af50d552f58%2Fdrvs%2Fmd%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A20%3A40Z&ske=2026-03-23T03%3A25%3A40Z&sks=b&skv=2026-02-06&sig=6MvXyysUR0bQxA5Ck%2BPde0es6FVLqN87VaEYzd8BxtA%3D&ac=oaisdsorprcentralus",
+  "downloadable_url": "https://videos.openai.com/az/files/00000000-7cc8-7284-bd3d-3af50d552f58%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A20%3A40Z&ske=2026-03-23T03%3A25%3A40Z&sks=b&skv=2026-02-06&sig=vIYgLpHg6nBPWOCYi5VneotDfEEhJbwVctfraN/i9Xw%3D&ac=oaisdsorprcentralus",
+  "download_urls": {
+    "watermark": "https://videos.openai.com/az/files/00000000-7cc8-7284-bd3d-3af50d552f58%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A20%3A40Z&ske=2026-03-23T03%3A25%3A40Z&sks=b&skv=2026-02-06&sig=vIYgLpHg6nBPWOCYi5VneotDfEEhJbwVctfraN/i9Xw%3D&ac=oaisdsorprcentralus",
+    "no_watermark": null,
+    "endcard_watermark": null
+  },
+  "width": 640,
+  "height": 352,
+  "duration_s": 5.1,
+  "generation_type": "video_gen",
+  "created_at": 1773643354.904818,
+  "prompt": "A beautiful cinematic shot of ocean waves crashing on a rocky shore at sunset",
+  "title": null,
+  "encodings": {
+    "source": {
+      "path": "https://videos.openai.com/az/files/00000000-7cc8-7284-bd3d-3af50d552f58%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A20%3A40Z&ske=2026-03-23T03%3A25%3A40Z&sks=b&skv=2026-02-06&sig=vIYgLpHg6nBPWOCYi5VneotDfEEhJbwVctfraN/i9Xw%3D&ac=oaisdsorprcentralus",
+      "size": 4530403,
+      "duration_secs": 5.1,
+      "ssim": 0.9929626
+    },
+    "source_wm": {
+      "path": "https://videos.openai.com/az/files/00000000-7cc8-7284-bd3d-3af50d552f58%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A20%3A40Z&ske=2026-03-23T03%3A25%3A40Z&sks=b&skv=2026-02-06&sig=vIYgLpHg6nBPWOCYi5VneotDfEEhJbwVctfraN/i9Xw%3D&ac=oaisdsorprcentralus",
+      "size": 4530403,
+      "duration_secs": 5.1,
+      "ssim": 0.9929626
+    },
+    "endcard_wm": null,
+    "thumbnail": {
+      "path": "https://videos.openai.com/az/files/986383fc14ec3f9_00000000-7cc8-7284-bd3d-3af50d552f58%2Fdrvs%2Fthumbnail%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A20%3A40Z&ske=2026-03-23T03%3A25%3A40Z&sks=b&skv=2026-02-06&sig=rmBuk/fjLTl6FeQMOn66olddiY2VbS1AMSBa6a/ECg4
+
+[9] kind=sora_draft, task_id=task_01kktntt4ae9kv537hnnns1vpr, error_reason=
+    SUCCESS! id=gen_01kktnwj2ff7nt0rmmbd08hc7d
+    Detail keys: ['can_create_character', 'can_extend', 'can_remix', 'can_storyboard', 'created_at', 'creation_config', 'download_urls', 'downloadable_url', 'draft_reviewed', 'duration_s', 'encodings', 'generation_id', 'generation_type', 'has_children', 'height', 'id', 'kind', 'operations', 'post', 'post_visibility', 'prompt', 'rooted_project', 'shot_data', 'storyboard_id', 'tags', 'task_id', 'title', 'unwrap', 'url', 'width']
+    downloadable_url: https://videos.openai.com/az/files/00000000-991c-7282-91e6-c90a454b8f68%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-
+    encodings keys: ['endcard_wm', 'gif', 'ld', 'md', 'source', 'source_wm', 'thumbnail', 'unfurl']
+    encodings.source.path = https://videos.openai.com/az/files/00000000-991c-7282-91e6-c90a454b8f68%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-
+    encodings.source_wm.path = https://videos.openai.com/az/files/00000000-991c-7282-91e6-c90a454b8f68%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-
+    encodings.thumbnail.path = https://videos.openai.com/az/files/d4994fced1f0d70_00000000-991c-7282-91e6-c90a454b8f68%2Fdrvs%2Fthumbnail%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2
+    encodings.unfurl.path = https://videos.openai.com/az/files/07d152a543a78c0_00000000-e120-7280-b9c1-d97c5503b2b7%2Fdrvs%2Flink_thumbnail%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r
+    encodings.md.path = https://videos.openai.com/az/files/a52c862f9d96f5f_00000000-991c-7282-91e6-c90a454b8f68%2Fdrvs%2Fmd%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-
+    encodings.ld.path = https://videos.openai.com/az/files/69a4911e5f564d9_00000000-991c-7282-91e6-c90a454b8f68%2Fdrvs%2Fld%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-
+    encodings.gif.path = https://videos.openai.com/az/files/e2f432c969392a0_00000000-991c-7282-91e6-c90a454b8f68%2Fdrvs%2Fgif%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02
+    Full JSON:
+{
+  "id": "gen_01kktnwj2ff7nt0rmmbd08hc7d",
+  "kind": "sora_draft",
+  "url": "https://videos.openai.com/az/files/a52c862f9d96f5f_00000000-991c-7282-91e6-c90a454b8f68%2Fdrvs%2Fmd%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A22%3A16Z&ske=2026-03-23T03%3A27%3A16Z&sks=b&skv=2026-02-06&sig=mvim0a565/e3hSPbwzYaDW0z1js3dtZXHrQac0LRZPY%3D&ac=oaisdsorprwestus",
+  "downloadable_url": "https://videos.openai.com/az/files/00000000-991c-7282-91e6-c90a454b8f68%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A22%3A16Z&ske=2026-03-23T03%3A27%3A16Z&sks=b&skv=2026-02-06&sig=lCLwIXohf7tdZomYFciv1D%2BW%2BEsIPkUJbqxFQJEg%2BDQ%3D&ac=oaisdsorprwestus",
+  "download_urls": {
+    "watermark": "https://videos.openai.com/az/files/00000000-991c-7282-91e6-c90a454b8f68%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A22%3A16Z&ske=2026-03-23T03%3A27%3A16Z&sks=b&skv=2026-02-06&sig=lCLwIXohf7tdZomYFciv1D%2BW%2BEsIPkUJbqxFQJEg%2BDQ%3D&ac=oaisdsorprwestus",
+    "no_watermark": null,
+    "endcard_watermark": null
+  },
+  "width": 640,
+  "height": 352,
+  "duration_s": 5.1,
+  "generation_type": "video_gen",
+  "created_at": 1773643141.135356,
+  "prompt": "A beautiful cinematic shot of ocean waves crashing on a rocky shore at sunset",
+  "title": null,
+  "encodings": {
+    "source": {
+      "path": "https://videos.openai.com/az/files/00000000-991c-7282-91e6-c90a454b8f68%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A22%3A16Z&ske=2026-03-23T03%3A27%3A16Z&sks=b&skv=2026-02-06&sig=lCLwIXohf7tdZomYFciv1D%2BW%2BEsIPkUJbqxFQJEg%2BDQ%3D&ac=oaisdsorprwestus",
+      "size": 4443656,
+      "duration_secs": 5.1,
+      "ssim": 0.9932622
+    },
+    "source_wm": {
+      "path": "https://videos.openai.com/az/files/00000000-991c-7282-91e6-c90a454b8f68%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A22%3A16Z&ske=2026-03-23T03%3A27%3A16Z&sks=b&skv=2026-02-06&sig=lCLwIXohf7tdZomYFciv1D%2BW%2BEsIPkUJbqxFQJEg%2BDQ%3D&ac=oaisdsorprwestus",
+      "size": 4443656,
+      "duration_secs": 5.1,
+      "ssim": 0.9932622
+    },
+    "endcard_wm": null,
+    "thumbnail": {
+      "path": "https://videos.openai.com/az/files/d4994fced1f0d70_00000000-991c-7282-91e6-c90a454b8f68%2Fdrvs%2Fthumbnail%2Fraw?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=3d249c53-07fa-4ba4-9b65-0bf8eb4ea46a&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-16T03%3A22%3A16Z&ske=2026-03-23T03%3A27%3A16Z&sks=b&skv=2026-02-06&sig=u4RNxh94AAv8vHFB7dECxHcnG7j/sl2FNoiR
+
+
+=== Checking sora_2_cookies.json ===
+Format: dict with keys ['cookies', 'origins']
+
+DONE!

@@ -1,0 +1,59 @@
+=== STARTING AUTONOMOUS DEBUGGING (SAFE LOG) ===
+[1] Initializing Browser...
+[VEO3] Đang kết nối tới Chrome (port 9222)...
+[VEO3] Không có cookie file và không có Chrome debug. Đang thử mở Chrome debug...
+[VEO3] Chrome launched!
+[VEO3] Browser sẵn sàng!
+
+[2] Testing Navigation to Flow...
+[VEO3] Navigating to Flow...
+[VEO3] Checks UI State (Attempt 1)...
+[VEO3] Chưa rõ trạng thái (Không thấy New Project, không thấy Editor). Retrying...
+[VEO3] Checks UI State (Attempt 2)...
+[VEO3] Thấy nút 'New Project'. Click ngay...
+[VEO3] Checks UI State (Attempt 3)...
+[VEO3] Chưa rõ trạng thái (Không thấy New Project, không thấy Editor). Retrying...
+
+!! CRITICAL FAILURE !!: Không thể vào Veo3 Editor (Kẹt ở Dashboard hoặc Loading quá lâu)
+Traceback (most recent call last):
+  File "C:\Users\thanh\AIVideo\debug_veo3_full_flow.py", line 49, in debug_flow
+    await client._goto_flow()
+  File "C:\Users\thanh\AIVideo\sora_tool\core\veo3_playwright_client.py", line 297, in _goto_flow
+    raise Exception("Không thể vào Veo3 Editor (Kẹt ở Dashboard hoặc Loading quá lâu)")
+Exception: Không thể vào Veo3 Editor (Kẹt ở Dashboard hoặc Loading quá lâu)
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001E95267DF80>
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\proactor_events.py", line 116, in __del__
+    _warn(f"unclosed transport {self!r}", ResourceWarning, source=self)
+                               ^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\proactor_events.py", line 80, in __repr__
+    info.append(f'fd={self._sock.fileno()}')
+                      ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\windows_utils.py", line 102, in fileno
+    raise ValueError("I/O operation on closed pipe")
+ValueError: I/O operation on closed pipe
+Exception ignored in: <function BaseSubprocessTransport.__del__ at 0x000001E95267C7C0>
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_subprocess.py", line 125, in __del__
+    _warn(f"unclosed transport {self!r}", ResourceWarning, source=self)
+                               ^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_subprocess.py", line 70, in __repr__
+    info.append(f'stdin={stdin.pipe}')
+                        ^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\proactor_events.py", line 80, in __repr__
+    info.append(f'fd={self._sock.fileno()}')
+                      ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\windows_utils.py", line 102, in fileno
+    raise ValueError("I/O operation on closed pipe")
+ValueError: I/O operation on closed pipe
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001E95267DF80>
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\proactor_events.py", line 116, in __del__
+    _warn(f"unclosed transport {self!r}", ResourceWarning, source=self)
+                               ^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\proactor_events.py", line 80, in __repr__
+    info.append(f'fd={self._sock.fileno()}')
+                      ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\windows_utils.py", line 102, in fileno
+    raise ValueError("I/O operation on closed pipe")
+ValueError: I/O operation on closed pipe

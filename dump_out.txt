@@ -1,0 +1,25 @@
+Going to https://labs.google/fx/vi/tools/flow/project/f834a957-9944-4e58-bcc0-c6cebe9945b4...
+Dumping all videos on the page...
+--- Video 0 ---
+SRC: /fx/api/trpc/media.getMediaUrlRedirect?name=622861cb-4c63-427e-8c83-bb4c041de936
+Parent HTML: <button class="sc-766dc7e2-1 bUbyAo sc-c33d76e1-1 fyyfef"><video src="/fx/api/trpc/media.getMediaUrlRedirect?name=622861cb-4c63-427e-8c83-bb4c041de936" playsinline="" crossorigin="anonymous" preload="none" class="sc-766dc7e2-2 cZKqkM"></video><img src="/fx/api/trpc/media.getMediaUrlRedirect?name=622...
+
+--- Video 1 ---
+SRC: /fx/api/trpc/media.getMediaUrlRedirect?name=092edf8e-abec-4bf8-9ad2-d719d1f6d027
+Parent HTML: <button class="sc-766dc7e2-1 bUbyAo sc-c33d76e1-1 fyyfef"><video src="/fx/api/trpc/media.getMediaUrlRedirect?name=092edf8e-abec-4bf8-9ad2-d719d1f6d027" playsinline="" crossorigin="anonymous" preload="none" class="sc-766dc7e2-2 cZKqkM"></video><img src="/fx/api/trpc/media.getMediaUrlRedirect?name=092...
+
+--- Video 2 ---
+SRC: /fx/api/trpc/media.getMediaUrlRedirect?name=b4243bcf-40c2-40e6-8578-0e5a947f267e
+Parent HTML: <button class="sc-766dc7e2-1 bUbyAo sc-c33d76e1-1 fyyfef"><video src="/fx/api/trpc/media.getMediaUrlRedirect?name=b4243bcf-40c2-40e6-8578-0e5a947f267e" playsinline="" crossorigin="anonymous" preload="none" class="sc-766dc7e2-2 cZKqkM"></video><img src="/fx/api/trpc/media.getMediaUrlRedirect?name=b42...
+
+--- Video 3 ---
+SRC: /fx/api/trpc/media.getMediaUrlRedirect?name=e9c9fb10-3266-4a97-a42f-20a83db2c49b
+Parent HTML: <button class="sc-766dc7e2-1 bUbyAo sc-c33d76e1-1 fyyfef"><video src="/fx/api/trpc/media.getMediaUrlRedirect?name=e9c9fb10-3266-4a97-a42f-20a83db2c49b" playsinline="" crossorigin="anonymous" preload="none" class="sc-766dc7e2-2 cZKqkM"></video><img src="/fx/api/trpc/media.getMediaUrlRedirect?name=e9c...
+
+Dumping all anchor tags with href...
+A Tag: /fx/vi/tools/flow/project/f834a957-9944-4e58-bcc0-c6cebe9945b4/edit/cc23f4b4-ad83-44cf-9320-0d060ac927cf
+A Tag: /fx/vi/tools/flow/project/f834a957-9944-4e58-bcc0-c6cebe9945b4/edit/f5283715-3298-4efe-ad24-4fb7a96c1323
+A Tag: /fx/vi/tools/flow/project/f834a957-9944-4e58-bcc0-c6cebe9945b4/edit/3d787710-fdce-499f-9c69-b82ed0d49970
+A Tag: /fx/vi/tools/flow/project/f834a957-9944-4e58-bcc0-c6cebe9945b4/edit/62b26af3-71df-48c6-ad36-e67df58521d5
+
+Saved full DOM to veo3_dom_dump.html

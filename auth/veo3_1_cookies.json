@@ -1,0 +1,75 @@
+{
+  "cookies": [
+    {
+      "name": "_ga",
+      "value": "GA1.1.1005499003.1772683247",
+      "domain": ".labs.google",
+      "path": "/",
+      "expires": 1807325029.730403,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "EMAIL",
+      "value": "%22thanhdat120903%40gmail.com%22",
+      "domain": "labs.google",
+      "path": "/",
+      "expires": 1775276863,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "NID",
+      "value": "529=M1jralhFg4Bj_RclKCBIsQfXDQ8DvwrIuE5AqugyMhJi0IPLYTuU5m6-bMecz1iiQJh9zvEVeRUkg5tKP0i-Ap5LiLCAw6LsOo20osaAOHJl6pueO3txlVtF6UZdikgvotFFYSalZ1U5FQqrFyNMuiBFFzpef0Xpf28_tx5zYyXvSwtaGhjwDHEq3zSXehxvzNGkcbGH17Md-X0m",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1788495879.843743,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__Host-GAPS",
+      "value": "1:9JbvxyafUhx9VSesjyY3x2CZznxMOw:xkZXZ-4Gm-QmiAnC",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1807323984.15722,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "OTZ",
+      "value": "8507668_76_76_104100_72_446760",
+      "domain": "accounts.google.com",
+      "path": "/",
+      "expires": 1775356072,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-next-auth.session-token",
+      "value": "eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..aa2nEVmaO5A4Ee_R.X3o-qULg_lsIWOwLafGODjCjOZ-7NuY3c4eG8j52ruxs8T5uJu6Opr0zv_D_VRXOASGqQbkfsgqOLkoZGXJcCfmWuck2gavHW5RWkuctX_GwnIszFUKraH7Y8uMuGqoVEVm0RymzMGPGbzloQVFZH7SFjO5W_qDsdI3QPqmnetmIiCjRWTQaiP8D57ZwAu5EqnnowYvAHlNCLRnBElDKCb8ZAnbgRsM4P9Kou18Q4nYFX4zvDFL0vlcUpA8ar7stu_s-Zsq94PxIXWA0qnRe68X9VQYYiD462dFEMtNrNsaPyw4L_0JH8B9SK_ZCi6VtUCcOWAILPf2qC64ZepPg-yPIBMh5c6PjR_ihQ072k9ztyfXJte0J2u9Im8HwZMNMz726UhHed6xWRgVBxG5oLgvnh-jZiYrhuNTlsEGKslj7j27liwoKDTVEtpqusWGaMaDiR4OiSEEzSlJuQ0yJCoQSBCk80e7iHwO6Tx4YbspU1CDAkki4AAqEq3ArI9RTYHEnTRTl5U3ggFgYVpom3BTk2n0spY_x3OXLOSG-Xh-qCrbJOo8GAWQSWfqH3byE3yhpedY79IEl0u8r0H-0iiPJtbvE752u7ppxLmKRM8EU-al8HbtNNqvlBpMMbI6TUzccIRL2Q1t3_4weM-qhCgT5gVjuNpgg7NdnK4XPgiK-RIAIDd_xWQ5dsbSkA_EtOI9A0xr1RkM6ntRUR-VheBZyrf_352WRjLI_eoCMNTM_uT1qHB0cMPl_Q7Y4JS07sHCqvovjTtXzwePgGZ1MVx2GSf9qRoD9lx8-p-GCqit8EI7twKCJek76O2j4ZEtlmYh3RwgcjldX2TYqXkgd5ACYuP1EvBKvFtsol9LhEKbl6Jne0NoHdpjMM1_ysgjm9elzO1spZrhEwkFUW5W37ES6K4miihmp5GD8gwNYOIbWgGhVi6k284QtpumoiGoO8N0FpJCRP6kh59PGbv0Oz30IaitHYWafeSjVkwZ--ZslaXbd70RlqTzEHSunmW3TlugY-h_V54oyIqUrnGmDOqZ7veslkg.x7xyQWygIL8CPSo1ADYK6A",
+      "domain": "labs.google",
+      "path": "/",
+      "expires": 1775357029.641791,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_X2GNH8R5NS",
+      "value": "GS2.1.s1772763983$o2$g1$t1772765029$j60$l0$h1494572777",
+      "domain": ".labs.google",
+      "path": "/",
+      "expires": 1807325029.764468,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

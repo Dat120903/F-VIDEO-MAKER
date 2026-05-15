@@ -1,0 +1,50 @@
+============================================================
+STARTING E2E TEST: 2 VIDEOS & POLLING
+============================================================
+Submitting job: beautiful cinematic drone shot of a tropical water...
+[DEBUG] _create_video_async called for prompt: beautiful cinematic drone shot...
+==================================================
+[STEP 1/6] Khoi dong Browser...
+[BROWSER] Khoi dong Sora voi profile: 1 (Ephemeral Context)...
+[ERROR] create_video that bai: 'charmap' codec can't encode character '\u1ed7' in position 11: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\thanh\AIVideo\sora_tool\core\sora_playwright_client.py", line 131, in _launch_browser
+    print("[BROWSER] Kh\u1edfi \u0111\u1ed9ng Ephemeral Context thành công!", flush=True)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u1edf' in position 12: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thanh\AIVideo\test_e2e_2videos.py", line 84, in <module>
+    asyncio.run(main())
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\thanh\AIVideo\test_e2e_2videos.py", line 45, in main
+    result_id = await client._create_video_async(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thanh\AIVideo\sora_tool\core\sora_playwright_client.py", line 1495, in _create_video_async
+    await self._launch_browser(cookie_path)
+  File "C:\Users\thanh\AIVideo\sora_tool\core\sora_playwright_client.py", line 133, in _launch_browser
+    print(f"[BROWSER] L\u1ed7i kh\u1edfi \u0111\u1ed9ng: {e}. Th\u1eed fallback launch...", flush=True)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u1ed7' in position 11: character maps to <undefined>
+Exception ignored in: <function BaseSubprocessTransport.__del__ at 0x00000226B062D620>
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_subprocess.py", line 126, in __del__
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_subprocess.py", line 104, in close
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\proactor_events.py", line 109, in close
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 799, in call_soon
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 545, in _check_closed
+RuntimeError: Event loop is closed

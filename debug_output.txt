@@ -1,0 +1,127 @@
+Cookie files: ['1234_cookies.json', '123_cookies.json', '129_cookies.json', '12_cookies.json', '1_cookies.json', 'grok_1_cookies.json', 'sora_1_cookies.json', 'sora_2_cookies.json', 'sora_a_cookies.json', 'sora_sora1_cookies.json', 'thanhdat120903_cookies.json', 'thanhdat_cookies.json', 'veo3_1209_cookies.json', 'veo3_1_cookies.json']
+
+============================================================
+Account: 1234_cookies.json
+  Auth OK: ?, token_len=1736
+
+  --- PENDING/V2 ---
+  HTTP 401: {
+  "error": {
+    "message": "Provided authentication token is expired. Please try signing in again.",
+    "type": null,
+    "code": "token_expired",
+    "param": null
+  },
+  "status": 401
+}
+
+============================================================
+Account: 123_cookies.json
+  SKIP: 'charmap' codec can't encode characters in position 11-12: character maps to <undefined>
+
+============================================================
+Account: 129_cookies.json
+  Auth OK: ?, token_len=1737
+
+  --- PENDING/V2 ---
+  HTTP 401: {
+  "error": {
+    "message": "Provided authentication token is expired. Please try signing in again.",
+    "type": null,
+    "code": "token_expired",
+    "param": null
+  },
+  "status": 401
+}
+
+============================================================
+Account: 12_cookies.json
+  Auth OK: ?, token_len=1736
+
+  --- PENDING/V2 ---
+  HTTP 401: {
+  "error": {
+    "message": "Provided authentication token is expired. Please try signing in again.",
+    "type": null,
+    "code": "token_expired",
+    "param": null
+  },
+  "status": 401
+}
+
+============================================================
+Account: 1_cookies.json
+  Auth OK: ?, token_len=1733
+
+  --- PENDING/V2 ---
+  HTTP 401: {
+  "error": {
+    "message": "Provided authentication token is expired. Please try signing in again.",
+    "type": null,
+    "code": "token_expired",
+    "param": null
+  },
+  "status": 401
+}
+
+============================================================
+Account: grok_1_cookies.json
+  SKIP: string indices must be integers, not 'str'
+
+============================================================
+Account: sora_1_cookies.json
+  SKIP: string indices must be integers, not 'str'
+
+============================================================
+Account: sora_2_cookies.json
+  SKIP: string indices must be integers, not 'str'
+
+============================================================
+Account: sora_a_cookies.json
+  SKIP: string indices must be integers, not 'str'
+
+============================================================
+Account: sora_sora1_cookies.json
+  SKIP: string indices must be integers, not 'str'
+
+============================================================
+Account: thanhdat120903_cookies.json
+  Auth OK: Daan Lucas (D12), token_len=1735
+
+  --- PENDING/V2 ---
+  Items: 0
+
+  --- DRAFTS ---
+  Items: 10
+
+    [0] TOP-LEVEL keys=['created_at', 'creation_config', 'draft_reviewed', 'error_reason', 'generation_id', 'generation_type', 'height', 'id', 'kind', 'prompt', 'storyboard_id', 'tags', 'task_id', 'title', 'width']
+        id=gen_69b8b2060d7881919081478ec266ba0a
+        task_id=task_01kkwqepjben5vg7z7y8cg011h
+        downloadable_url=N/A
+        url=N/A
+
+    [1] TOP-LEVEL keys=['created_at', 'creation_config', 'draft_reviewed', 'error_reason', 'generation_id', 'generation_type', 'height', 'id', 'kind', 'prompt', 'storyboard_id', 'tags', 'task_id', 'title', 'width']
+        id=gen_69b8b2059b3c81918a627fbd72ea14f9
+        task_id=task_01kkwqendmecftpvh4q1mj6e7f
+        downloadable_url=N/A
+        url=N/A
+
+    [2] TOP-LEVEL keys=['created_at', 'creation_config', 'draft_reviewed', 'error_reason', 'generation_id', 'generation_type', 'height', 'id', 'kind', 'prompt', 'storyboard_id', 'tags', 'task_id', 'title', 'width']
+        id=gen_69b8b2050a6081919d459c46d4b6d6d5
+        task_id=task_01kkwqeksnfezbh8j07rk4xwvf
+        downloadable_url=N/A
+        url=N/A
+
+    [3] TOP-LEVEL keys=['created_at', 'creation_config', 'draft_reviewed', 'error_reason', 'generation_id', 'generation_type', 'height', 'id', 'kind', 'prompt', 'storyboard_id', 'tags', 'task_id', 'title', 'width']
+        id=gen_69b8ae076e788191a45141b4b8a78ffa
+        task_id=task_01kkwpfg4ze0e93ajbxjghcszy
+        downloadable_url=N/A
+        url=N/A
+
+    [4] TOP-LEVEL keys=['created_at', 'creation_config', 'draft_reviewed', 'error_reason', 'generation_id', 'generation_type', 'height', 'id', 'kind', 'prompt', 'storyboard_id', 'tags', 'task_id', 'title', 'width']
+        id=gen_69b8ae05dfdc8191b0ce8b0cbd36ceee
+        task_id=task_01kkwpfe2ef7g93b30dta36q79
+        downloadable_url=N/A
+        url=N/A
+
+DONE!

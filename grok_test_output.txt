@@ -1,0 +1,21 @@
+Testing Grok Playwright Client end-to-end bypass...
+Traceback (most recent call last):
+  File "C:\Users\thanh\AIVideo\sora_tool\tests\test_direct_grok_client.py", line 27, in <module>
+    asyncio.run(run_direct_grok_client_test())
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\thanh\AIVideo\sora_tool\tests\test_direct_grok_client.py", line 9, in run_direct_grok_client_test
+    await client._launch_browser(cookie_path="grok_1_cookies.json")
+  File "C:\Users\thanh\AIVideo\sora_tool\core\grok_playwright_client.py", line 98, in _launch_browser
+    print(f"[BROWSER] Kh\u1edfi \u0111\u1ed9ng Grok v\u1edbi profile: {profile_name}...", flush=True)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u1edf' in position 12: character maps to <undefined>

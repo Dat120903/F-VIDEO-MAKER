@@ -1,0 +1,48 @@
+Token len: 1735
+Drafts: 10
+
+First draft: id=gen_69b8b2060d7881919081478ec266ba0a, task_id=task_01kkwqepjben5vg7z7y8cg011h, gen_id=gen_69b8b2060d7881919081478ec266ba0a
+
+--- POST /drafts/gen_69b8b2060d7881919081478ec266ba0a/read ---
+Status: 200
+Keys: ['created_at', 'creation_config', 'draft_reviewed', 'error_reason', 'generation_id', 'generation_type', 'height', 'id', 'kind', 'prompt', 'storyboard_id', 'tags', 'task_id', 'title', 'width']
+downloadable_url: N/A
+url: N/A
+
+Full detail JSON (first 2000 chars):
+{
+  "id": "gen_69b8b2060d7881919081478ec266ba0a",
+  "kind": "sora_error",
+  "width": 352,
+  "height": 640,
+  "created_at": null,
+  "prompt": "qu\u1ea3ng c\u00e1o gi\u00e0y",
+  "title": null,
+  "task_id": "task_01kkwqepjben5vg7z7y8cg011h",
+  "draft_reviewed": false,
+  "error_reason": "preprocessing_validation",
+  "creation_config": {
+    "remix_target_post": null,
+    "style": null,
+    "inpaint_image": null,
+    "reference_inpaint_items": null,
+    "prompt": "qu\u1ea3ng c\u00e1o gi\u00e0y",
+    "task_id": null,
+    "cameo_profiles": null,
+    "orientation": "portrait",
+    "n_frames": 450,
+    "storyboard_id": null,
+    "editing_config": null
+  },
+  "storyboard_id": null,
+  "tags": [],
+  "generation_id": "gen_69b8b2060d7881919081478ec266ba0a",
+  "generation_type": ""
+}
+
+--- GET /drafts/gen_69b8b2060d7881919081478ec266ba0a ---
+Status: 200
+Keys: ['created_at', 'creation_config', 'draft_reviewed', 'error_reason', 'generation_id', 'generation_type', 'height', 'id', 'kind', 'prompt', 'storyboard_id', 'tags', 'task_id', 'title', 'width']
+downloadable_url: N/A
+
+DONE!

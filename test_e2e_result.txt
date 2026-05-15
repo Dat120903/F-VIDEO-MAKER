@@ -1,0 +1,37 @@
+[15:50:31] ============================================================
+[15:50:31] E2E TEST: Full Sora Video Generation
+[15:50:31] ============================================================
+[15:50:32] Loaded 94 cookies
+[15:50:32] STEP 1: Navigating to Sora drafts...
+[15:50:38] Waiting for composer...
+[15:50:38] Textarea found!
+[15:50:38] STEP 2: Typing prompt: 'a cute cat playing with a ball of yarn in a cozy room'
+[15:50:42] Prompt typed successfully!
+[15:50:42] Prompt verification: 'a cute cat playing with a ball of yarn in a cozy r...' (len=53)
+[15:50:42] STEP 3: Opening Settings menu...
+[15:50:42] Settings button found: aria='Settings' at (979, 686)
+[15:50:43] Settings menu OPENED with 3 items:
+[15:50:43]   - OrientationPortrait
+[15:50:43]   - Duration10s
+[15:50:43]   - Videos1 video
+[15:50:43] Attempting to select Landscape orientation...
+[15:50:43] Settings menu closed.
+[15:50:43] STEP 4: Taking snapshot of existing drafts...
+[15:50:43] Snapshot: 8 existing drafts
+[15:50:43] STEP 5: Finding and clicking Create button...
+[15:50:43] Create button state: {"disabled": false, "dataDisabled": "false", "dataState": "closed"}
+[15:50:43] Clicking Create button...
+[15:50:43] Create button clicked via Playwright!
+[15:50:46] STEP 6: Verifying submission...
+[15:50:46] SUCCESS! Prompt cleared (len=0). Video generation SUBMITTED!
+[15:50:46] STEP 7: Monitoring video generation (polling every 10s, max 5 min)...
+[15:50:46] [0s] Grid: 2 total, 2 new | Ready: 0, Loading: 0, Violation: 1
+[15:50:46]   Card 0: UNKNOWN | href=
+[15:50:46]   Card 1: VIOLATION | href=
+[15:50:46] ALL VIOLATED! Generation failed due to content policy.
+[15:50:46] 
+============================================================
+[15:50:46] E2E TEST COMPLETE!
+[15:50:46] Results saved to: c:\Users\thanh\AIVideo\test_e2e_result.txt
+[15:50:46] Browser staying open for 30s for manual inspection...
+[15:50:46] ============================================================

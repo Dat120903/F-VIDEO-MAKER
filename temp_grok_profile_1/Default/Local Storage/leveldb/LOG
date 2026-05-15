@@ -1,0 +1,18 @@
+2026/04/21-13:19:32.157 406c Reusing MANIFEST C:\Users\thanh\AIVideo\temp_grok_profile_1\Default\Local Storage\leveldb/MANIFEST-000001
+2026/04/21-13:19:32.163 406c Recovering log #11
+2026/04/21-13:19:32.165 406c Reusing old log C:\Users\thanh\AIVideo\temp_grok_profile_1\Default\Local Storage\leveldb/000011.log 
+2026/04/21-13:20:32.175 6780 Level-0 table #15: started
+2026/04/21-13:20:32.182 6780 Level-0 table #15: 81736 bytes OK
+2026/04/21-13:20:32.184 6780 Delete type=0 #11
+2026/04/21-13:21:20.501 6780 Level-0 table #17: started
+2026/04/21-13:21:20.509 6780 Level-0 table #17: 80888 bytes OK
+2026/04/21-13:21:20.513 6780 Delete type=0 #14
+2026/04/21-13:21:20.514 6780 Compacting 4@0 + 1@1 files
+2026/04/21-13:21:20.523 6780 Generated table #18@0: 222 keys, 83672 bytes
+2026/04/21-13:21:20.524 6780 Compacted 4@0 + 1@1 files => 83672 bytes
+2026/04/21-13:21:20.525 6780 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/21-13:21:20.530 6780 Delete type=2 #8
+2026/04/21-13:21:20.530 6780 Delete type=2 #10
+2026/04/21-13:21:20.531 6780 Delete type=2 #12
+2026/04/21-13:21:20.531 6780 Delete type=2 #15
+2026/04/21-13:21:20.531 6780 Delete type=2 #17
